@@ -3,6 +3,7 @@
 - [Table of contents](#table-of-contents)
 - [Commiter vs. Author](#commiter-vs-author)
 - [Commit message: subject vs body](#commit-message-subject-vs-body)
+- [`git shortlog`](#git-shortlog)
 - [`git log`](#git-log)
   - [Date and time formats](#date-and-time-formats)
   - [`--pretty=format`](#--prettyformat)
@@ -49,6 +50,12 @@ A **commit message** consists of:
 A **commit subject** is a **first** `-m` *argument* and **commit body** is a **second** `-m` *argument*:
 - `git commit -m "subject" -m "body"`
 
+
+<br>
+
+# `git shortlog`
+- `git shortlog --summary --numbered` or `git shortlog -ns`;
+- `git shortlog -ns --since '3 month ago' -- xxxxx`;
 
 <br>
 
